@@ -6,3 +6,12 @@
     "memberPw" : "asdf"
 }
 ```
+
+ ㅤ
+## Response
+### ⭕️ Success
+```json
+test@test.com
+```
+
+### ❌ Fail
