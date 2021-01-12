@@ -1,3 +1,9 @@
+|Function|URL|Method|
+|--------|---|------|
+|로그인|/users/login/google|GET|
+
+<br/>
+
 ## Request
 
 ```json
