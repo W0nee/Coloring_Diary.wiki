@@ -5,7 +5,6 @@
 <br>
 
 ## Request
-
 ```json
 {
     "memberEmail" : "test@test.com",
