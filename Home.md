@@ -1,6 +1,6 @@
 ### 👤 유저
 
-|Function|URL|Method|Part|
+|Function|URL|Method|Leader|
 |--------|---|------|----|
 |[구글 로그인](googleLogin)|/users/login/google|GET|Park|
 |[카카오 로그인](kakaoLogin)|/users/login/kakao|GET|Kim|
