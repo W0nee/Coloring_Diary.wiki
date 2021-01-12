@@ -1,4 +1,4 @@
-## Request Body
+## Request
 
 ```json
 {
@@ -7,8 +7,11 @@
 }
 ```
 
+</br>
+
  ㅤ
 ## Response
+
 ### ⭕️ Success
 ```json
 test@test.com
