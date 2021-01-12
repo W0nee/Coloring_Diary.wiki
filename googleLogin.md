@@ -1,4 +1,5 @@
 ## Request Body
+
 ```json
 {
     "memberEmail" : "test@test.com",
