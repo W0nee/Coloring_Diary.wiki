@@ -1,6 +1,6 @@
 |Function|URL|Method|
 |--------|---|------|
-|로그인|/users/login/google|GET|
+|구글 로그인|/users/login/google|GET|
 
 <br/>
 
