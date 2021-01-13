@@ -13,7 +13,7 @@
 ### ⭕️ Success
 ```json
 {
-"displayName": "빡경"
+    "displayName": "빡경"
 }
 ```
 
