@@ -11,10 +11,11 @@
 |[메인 화면3](main3)|/main/3|GET|---|
 |[장소 검색](mapSearch)|/map/search/{keyword}|GET|
 |[글 작성](writeDiary)|/diary/write|GET|
-|[글 저장](saveDiary)|/diary/save|POST
+|[글 저장](saveDiary)|/diary/save|POST|
+|[지역 글 보기](getLocalDiary)|/diary/{address3}|GET|
 |[전체 글 보기](getDiary)|/mypage/diary|GET|
 |[전체 글 보기 => 필터](getDiary_Filter)|/mypage/diary/{emotion}|GET|
-|[전체 글 보기 => 수정](modifyDiary)|/mypage/diary/modify|PUT|
+|[전체 글 보기 => 수정](editDiary)|/mypage/diary/edit|PUT|
 |[전체 글 보기 => 삭제](deleteDiary)|/mypage/diary/delete|DELETE|
 |[즐겨찾기 보기](getFavorite)|/mypage/favorite|GET|
 |[즐겨찾기 생성](createFavorite)|/mypage/favorite/create|POST|
@@ -22,6 +23,10 @@
 |[즐겨찾기 폴더 보기 => 필터](getFavoriteList_Filter)|/mypage/favorite/{folder}/{emotion}|GET|
 
 
-|즐겨찾기 글 보기|
+
+address1 : "수도권"  "강원도"
+address2 : "서울"      
+address3 : "송파구"   "춘천시"
+addressName : "올림픽 공원"
 
 
