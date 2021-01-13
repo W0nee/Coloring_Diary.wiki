@@ -7,7 +7,13 @@
 ## Request
 ```json
 {
-    "displayName": "빡경"
+    "address": "서울 송파구 (올림픽 공원)",
+    "title": "코로나 탈출기",
+    "year" : "1995",
+    "month" : "02",
+    "month" : "15",
+    "emotion": "Happy",
+    "content": "짱 잼 bb"
 }
 ```
 
@@ -18,7 +24,7 @@
 ### ⭕️ Success
 ```json
 {
-    "displayName": "빡경"
+    "status": "200"
 }
 ```
 
