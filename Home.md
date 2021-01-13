@@ -6,16 +6,22 @@
 |[카카오 로그인](kakaoLogin)|/users/login/kakao|GET|Kim|
 |[네이버 로그인](naverLogin)|/users/login/naver|GET|Kwak|
 |[로그아웃](logout)|/users/logout|GET|---|
-|[메인 화면](main1)|/main/1|GET|---|
-|[메인 화면](main2)|/main/2|GET|---|
-|[메인 화면](main3)|/main/3|GET|---|
-|[장소 검색](mapSearch)|/map/search/{content}|GET
-|[글 작성](writeDiary)|/diary/write|GET
-|[글 수정](modifyDiary)|/diary/modify|PUT
-|[글 삭제](deleteDiary)|/diary/delete|DELETE
+|[메인 화면1](main1)|/main/1|GET|---|
+|[메인 화면2](main2)|/main/2|GET|---|
+|[메인 화면3](main3)|/main/3|GET|---|
+|[장소 검색](mapSearch)|/map/search/{keyword}|GET|
+|[글 작성](writeDiary)|/diary/write|GET|
+|[글 수정](modifyDiary)|/diary/modify|PUT|
+|[글 삭제](deleteDiary)|/diary/delete|DELETE|
 |[글 저장](saveDiary)|/diary/save|POST
+|[전체 글 보기](getDiary)|/mypage/diary|GET|
+|[전체 글 보기 -> 필터](getDiary_Filter)|/mypage/diary/{emotion}|GET|
+|[즐겨찾기 보기](getFavorite)|/mypage/favorite|GET|
+|[즐겨찾기 만들기](createFavorite)|/mypage/favorite/create|POST|
+|[즐겨찾기 폴더 보기](getFavoriteList)|/mypage/favorite/{folder}|GET|
+|[즐겨찾기 폴더 보기 -> 필터](getFavoriteList_Filter)|/mypage/favorite/{folder}/{emotion}|GET|
 
-|나의 글 목록 보기|
-|나의 즐겨찾기 글 목록 보기|
+
+|즐겨찾기 글 보기|
 
 
