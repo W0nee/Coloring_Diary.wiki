@@ -19,6 +19,6 @@
 |[전체 글 보기 => 삭제](deleteDiary)|/mypage/diary/delete|DELETE|
 |[즐겨찾기 폴더 보기](getFavorite)|/mypage/favorite|GET|
 |[즐겨찾기 폴더 생성](createFavorite)|/mypage/favorite/create|POST|
-|[즐겨찾기 폴더 내 글 보기](getFavoriteList)|/mypage/favorite/{folder}|GET|
-|[즐겨찾기 폴더 내 글 보기 => 필터](getFavoriteList_Filter)|/mypage/favorite/{folder}/{emotion}|GET|
+|[즐겨찾기 폴더 글 보기](getFavoriteList)|/mypage/favorite/{folder}|GET|
+|[즐겨찾기 폴더 글 보기 => 필터](getFavoriteList_Filter)|/mypage/favorite/{folder}/{emotion}|GET|
 
