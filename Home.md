@@ -6,13 +6,34 @@
 |[카카오 로그인](kakaoLogin)|/users/login/kakao|GET|Kim|
 |[네이버 로그인](naverLogin)|/users/login/naver|GET|Kwak|
 |[로그아웃](logout)|/users/logout|GET|---|
+
+### 👤 유저
+
+|Function|URL|Method|Leader|
+|--------|---|------|----|
 |[메인 화면1](main1)|/main/1|GET|---|
 |[메인 화면2](main2)|/main/2|GET|---|
 |[메인 화면3](main3)|/main/3|GET|---|
+
+### 👤 유저
+
+|Function|URL|Method|Leader|
+|--------|---|------|----|
 |[장소 검색](mapSearch)|/map/search/{keyword}|GET|
+
+
+### 👤 유저
+
+|Function|URL|Method|Leader|
+|--------|---|------|----|
 |[글 작성](writeDiary)|/diary/write|GET|
 |[글 저장](saveDiary)|/diary/save|POST|
 |[지역 글 보기](getLocalDiary)|/diary/{address3}|GET|
+
+### 👤 유저
+
+|Function|URL|Method|Leader|
+|--------|---|------|----|
 |[전체 글 보기](getDiary)|/mypage/diary|GET|
 |[전체 글 보기 => 필터](getDiary_Filter)|/mypage/diary/{emotion}|GET|
 |[전체 글 보기 => 수정](editDiary)|/mypage/diary/edit|PUT|
