@@ -5,12 +5,6 @@
 <br>
 
 ## Request
-```json
-{
-    "memberEmail" : "test@test.com",
-    "memberPw" : "asdf"
-}
-```
 
 <br>
 
@@ -18,7 +12,7 @@
 
 ### ⭕️ Success
 ```json
-test@test.com
+
 ```
 
 ### ❌ Fail
