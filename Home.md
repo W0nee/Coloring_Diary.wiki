@@ -6,8 +6,15 @@
 |[카카오 로그인](kakaoLogin)|/users/login/kakao|GET|Kim|
 |[네이버 로그인](naverLogin)|/users/login/naver|GET|Kwak|
 |[로그아웃](logout)|/users/logout|GET|---|
+
+// Map
 |[장소 검색](mapSearch)|/map/search/{content}|GET
-|[로그아웃](logout)|/users/logout|GET|---|
+
+// Diary
+|[글 작성](writeDiary)|/diary/write|GET
+|[글 수정](modifyDiary)|/diary/modify|PUT
+|[글 삭제](deleteDiary)|/diary/delete|DELETE
+|[글 저장](saveDiary)|/diary/save|POST
 
 |나의 글 목록 보기|
 |나의 즐겨찾기 글 목록 보기|
