@@ -25,7 +25,7 @@
 <br>
 
 
-### 👤 글
+### ✍ 글
 
 |Function|URL|Method|Leader|
 |--------|---|------|----|
@@ -34,7 +34,7 @@
 |[지역 글 보기](getLocalDiary)|/diary/{address3}|GET|
 <br>
 
-### 👤 마이페이지
+### 📔 마이페이지
 
 |Function|URL|Method|Leader|
 |--------|---|------|----|
