@@ -22,11 +22,3 @@
 |[즐겨찾기 폴더 보기](getFavoriteList)|/mypage/favorite/{folder}|GET|
 |[즐겨찾기 폴더 보기 => 필터](getFavoriteList_Filter)|/mypage/favorite/{folder}/{emotion}|GET|
 
-
-
-address1 : "수도권"  "강원도"
-address2 : "서울"      
-address3 : "송파구"   "춘천시"
-addressName : "올림픽 공원"
-
-
