@@ -13,7 +13,7 @@
 ### ⭕️ Success
 ```json
 {
-    "status": "200"
+    "address": "서울 송파구 (올림픽 공원)"
 }
 ```
 
