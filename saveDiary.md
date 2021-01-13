@@ -11,7 +11,7 @@
     "title": "코로나 탈출기",
     "year" : "1995",
     "month" : "02",
-    "month" : "15",
+    "day" : "15",
     "emotion": "Happy",
     "content": "짱 잼 bb"
 }
