@@ -23,7 +23,7 @@
 ```json
 {
     "status" : "201",
-    "address" : "", 
+    "address" : ""
 }
 ```
 
