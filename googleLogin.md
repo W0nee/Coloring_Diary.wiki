@@ -11,10 +11,10 @@
 ## Response
 
 ### ⭕️ Success
-```json
+
 {
     "displayName": "빡경"
 }
-```
+
 
 ### ❌ Fail
