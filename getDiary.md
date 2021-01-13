@@ -16,10 +16,8 @@
     "year" : "1995",
     "month" : "02",
     "day" : "15",
-    "emotion": "Happy",
-    "content": "짱 잼 bb"
+    "title": "코로나 탈출기"
 }
-
 ```
 
 ### ❌ Fail
