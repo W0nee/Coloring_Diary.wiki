@@ -6,7 +6,9 @@
 |[카카오 로그인](kakaoLogin)|/users/login/kakao|GET|Kim|
 |[네이버 로그인](naverLogin)|/users/login/naver|GET|Kwak|
 |[로그아웃](logout)|/users/logout|GET|---|
-|[메인 화면](main)|/|GET|---|
+|[메인 화면](main1)|/main/1|GET|---|
+|[메인 화면](main2)|/main/2|GET|---|
+|[메인 화면](main3)|/main/3|GET|---|
 |[장소 검색](mapSearch)|/map/search/{content}|GET
 |[글 작성](writeDiary)|/diary/write|GET
 |[글 수정](modifyDiary)|/diary/modify|PUT
