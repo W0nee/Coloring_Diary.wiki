@@ -1,4 +1,4 @@
-### 👤 메인
+### 📌 메인
 
 |Function|URL|Method|Leader|
 |--------|---|------|----|
@@ -7,7 +7,7 @@
 |[메인 화면3](main3)|/main/3|GET|---|
 <br>
 
-### 👤 유저
+### 👯‍♀️ 유저
 
 |Function|URL|Method|Leader|
 |--------|---|------|----|
@@ -17,7 +17,7 @@
 |[로그아웃](logout)|/users/logout|GET|---|
 <br>
 
-### 👤 장소
+### 🏕 장소
 
 |Function|URL|Method|Leader|
 |--------|---|------|----|
