@@ -17,7 +17,7 @@
 |[전체 글 보기 => 수정](modifyDiary)|/mypage/diary/modify|PUT|
 |[전체 글 보기 => 삭제](deleteDiary)|/mypage/diary/delete|DELETE|
 |[즐겨찾기 보기](getFavorite)|/mypage/favorite|GET|
-|[즐겨찾기 만들기](createFavorite)|/mypage/favorite/create|POST|
+|[즐겨찾기 생성](createFavorite)|/mypage/favorite/create|POST|
 |[즐겨찾기 폴더 보기](getFavoriteList)|/mypage/favorite/{folder}|GET|
 |[즐겨찾기 폴더 보기 => 필터](getFavoriteList_Filter)|/mypage/favorite/{folder}/{emotion}|GET|
 
