@@ -13,7 +13,10 @@
 ### ⭕️ Success
 ```json
 {
-    "address": "서울 송파구 (올림픽 공원)"
+    "address1": "수도권",
+    "address2": "서울",
+    "address3": "송파구",
+    "addressName": "올림픽 공원"
 }
 ```
 
