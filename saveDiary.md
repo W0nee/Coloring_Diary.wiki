@@ -1,6 +1,6 @@
 |Function|URL|Method|
 |--------|---|------|
-|구글 로그인|/users/login/google|GET|
+|글 저장|/diary/save|POST|
 
 <br>
 
