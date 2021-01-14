@@ -1,6 +1,6 @@
 |Function|URL|Method|
 |--------|---|------|
-|구글 로그인|/users/login/google|GET|
+|지역 글 보기|/diary/{address3}|GET|
 
 <br>
 
