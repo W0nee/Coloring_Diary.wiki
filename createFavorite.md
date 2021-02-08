@@ -1,6 +1,6 @@
 |Function|URL|Method|
 |--------|---|------|
-|구글 로그인|/mypage/favorite/create|GET|
+|즐겨찾기 폴더 생성|/mypage/favorite/create|GET|
 
 <br>
 
