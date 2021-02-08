@@ -1,6 +1,6 @@
 |Function|URL|Method|
 |--------|---|------|
-|전체 글 보기 => 수정|/mypage/diary/{emotion}|GET|
+|전체 글 보기 => 수정|/mypage/diary/edit|GET|
 
 <br>
 
