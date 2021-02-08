@@ -1,6 +1,6 @@
 |Function|URL|Method|
 |--------|---|------|
-|구글 로그인|/mypage/diary/{emotion}|GET|
+|전체 글 보기 => 필터|/mypage/diary/{emotion}|GET|
 
 <br>
 
