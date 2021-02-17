@@ -31,6 +31,7 @@
 |--------|---|------|----|
 |[글 작성](writeDiary)|/diary/write|GET|
 |[글 저장](saveDiary)|/diary/save|POST|
+|[글 삭제](deleteDiary)|/diary/delete|GET|
 |[지역 글 보기](getLocalDiary)|/diary/{address3}|GET|
 <br>
 
