@@ -7,11 +7,11 @@
 ## Request
 ```json
 {
-    "title": "코로나 탈출기",
+    "emotion": "Happy",
     "start_date" : "2020-02-03",
     "finish_date" : "2020-02-06",
+    "title": "코로나 탈출기",
     "location": "서울 송파구",
-    "emotion": "Happy",
     "content": "짱 잼 bb"
 }
 ```
