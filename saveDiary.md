@@ -7,11 +7,10 @@
 ## Request
 ```json
 {
-    "address": "서울 송파구 (올림픽 공원)",
     "title": "코로나 탈출기",
-    "year" : "1995",
-    "month" : "02",
-    "day" : "15",
+    "start_date" : "2020-02-03",
+    "finish_date" : "2020-02-06",
+    "location": "서울 송파구",
     "emotion": "Happy",
     "content": "짱 잼 bb"
 }
