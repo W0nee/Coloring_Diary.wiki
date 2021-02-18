@@ -1,6 +1,6 @@
 |Function|URL|Method|
 |--------|---|------|
-|전체 글 보기 => 삭제|/mypage/diary/delete|GET|
+|전체 글 보기 => 삭제|/mypage/diary/delete|POST|
 
 <br>
 
@@ -9,6 +9,9 @@
 <br>
 
 ## Response
+{
+    "id" : 1
+}
 
 ### ⭕️ Success
 ```json
