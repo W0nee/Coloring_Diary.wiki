@@ -12,8 +12,8 @@
     "finish_date" : "2020-02-06",
     "title": "코로나 탈출기",
     "location": "서울 송파구",
-    "content": "짱 잼 bb"
-    "attachment": "file array"
+    "content": "짱 잼 bb",
+    "attachment": "[file array]"
 }
 ```
 
