@@ -5,13 +5,15 @@
 <br>
 
 ## Request
+```json
+{
+    "id" : 1
+}
+```
 
 <br>
 
 ## Response
-{
-    "id" : 1
-}
 
 ### ⭕️ Success
 ```json
