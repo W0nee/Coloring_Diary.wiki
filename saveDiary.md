@@ -13,7 +13,7 @@
     "title": "코로나 탈출기",
     "location": "서울 송파구",
     "content": "짱 잼 bb"
-    "attachment": [file array]
+    "attachment": "file array"
 }
 ```
 
